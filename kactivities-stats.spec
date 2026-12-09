@@ -24,6 +24,7 @@ BuildRequires: pkgconfig(Qt5QuickWidgets)
 BuildRequires: pkgconfig(Qt5Test)
 BuildRequires: pkgconfig(Qt5Network)
 BuildRequires: cmake(ECM)
+BuildRequires: extra-cmake-modules-plasma5
 BuildRequires: cmake(KF5Config) >= %{version}
 BuildRequires: cmake(KF5Activities)
 BuildRequires: boost-devel
